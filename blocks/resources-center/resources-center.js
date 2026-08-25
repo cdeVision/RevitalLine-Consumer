@@ -1,6 +1,9 @@
 jQuery(function($){
 
-	$('.cdev_resources_loadmore').on('click', function(e){
+	// Delegated on document: the button is injected by React after this
+	// script runs inside the WP 7+ editor iframe, so a direct .on() bind
+	// at ready time would never attach.
+	$(document).on('click', '.cdev_resources_loadmore', function(e){
 		e.preventDefault();
 
 		var button = $(this),

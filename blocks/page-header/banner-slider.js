@@ -3,6 +3,24 @@
 (function ($) {
   'use strict';
 
+  function isEditorCanvas() {
+    try {
+      return !!(window.frameElement && window.frameElement.getAttribute('name') === 'editor-canvas');
+    } catch (e) {
+      return document.documentElement.classList.contains('block-editor-iframe__html');
+    }
+  }
+
+  function viewportWidth() {
+    var width = $(window).width();
+    if (isEditorCanvas()) {
+      try {
+        width = Math.max(width, window.parent.innerWidth || 0);
+      } catch (e) {}
+    }
+    return width;
+  }
+
   function initializeBannerSlick() {
     $('.page-header-block .banner_slideshow').not('.slick-initialized').each(function () {
       var $slideshow = $(this);
@@ -17,7 +35,7 @@
         autoplay: true,
         pauseOnHover: true,
         autoplaySpeed: 4000,
-        arrows: $(window).width() > 1360,
+        arrows: viewportWidth() > 1360,
         dots: false,
         infinite: true,
         speed: 800,
@@ -49,18 +67,12 @@
     debounceTimer = window.setTimeout(runInit, 100);
   });
 
-  if (document.body) {
-    domObserver.observe(document.body, { childList: true, subtree: true });
-  } else {
-    document.addEventListener('DOMContentLoaded', function () {
-      if (document.body) {
-        domObserver.observe(document.body, { childList: true, subtree: true });
-      }
-    });
+  if (document.documentElement) {
+    domObserver.observe(document.documentElement, { childList: true, subtree: true });
   }
 
   $(window).on('resize', function () {
-    var wide = $(window).width() > 1360;
+    var wide = viewportWidth() > 1360;
     $('.page-header-block .banner_slideshow.slick-initialized').each(function () {
       $(this).slick('slickSetOption', 'arrows', wide, true);
     });

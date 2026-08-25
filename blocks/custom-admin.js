@@ -11,6 +11,16 @@
 // console.log('custom-admin.js loaded');
 
 
+// WP 7+ always iframes the post editor canvas, so the page-header markup
+// lives inside iframe[name="editor-canvas"], not in this (parent) document.
+function getEditorCanvasDocument() {
+    const iframe = document.querySelector('iframe[name="editor-canvas"]');
+    if (iframe) {
+        return iframe.contentDocument || iframe.contentWindow.document;
+    }
+    return document;
+}
+
 // Sync page header title with post title in real-time
 wp.domReady(() => {
     const { select, subscribe } = wp.data;
@@ -26,7 +36,7 @@ wp.domReady(() => {
             previousTitle = currentTitle;
 
             // Find the page header title element and update it directly
-            const headerBlock = document.querySelector('.page-header-block .header-banner-text .h1');
+            const headerBlock = getEditorCanvasDocument().querySelector('.page-header-block .header-banner-text .h1');
             // Skip if title has an override (ACF override_page_title or other override)
             if (headerBlock && !headerBlock.hasAttribute('data-title-override')) {
                 // Preserve any parent link HTML (e.g., "Artist: ")

@@ -514,6 +514,35 @@
             "allow_in_bindings": 1
         },
         {
+            "key": "field_6a7c80f1d80ce",
+            "label": "Resources Center",
+            "name": "resources_center",
+            "aria-label": "",
+            "type": "image_aspect_ratio_crop",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "crop_type": "pixel_size",
+            "aspect_ratio_width": 500,
+            "aspect_ratio_height": 300,
+            "return_format": "url",
+            "preview_size": "full",
+            "library": "uploadedTo",
+            "min_width": 500,
+            "min_height": 300,
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "",
+            "allow_in_bindings": 1
+        },
+        {
             "key": "field_6892666f70c49",
             "label": "Slideshow",
             "name": "slideshow",
@@ -546,6 +575,35 @@
             "key": "field_67b4f2398e02d",
             "label": "Spacer",
             "name": "spacer",
+            "aria-label": "",
+            "type": "image_aspect_ratio_crop",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "crop_type": "pixel_size",
+            "aspect_ratio_width": 500,
+            "aspect_ratio_height": 300,
+            "return_format": "url",
+            "preview_size": "full",
+            "library": "uploadedTo",
+            "min_width": 500,
+            "min_height": 300,
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_6a7c8101d80cf",
+            "label": "Testimonials",
+            "name": "testimonials",
             "aria-label": "",
             "type": "image_aspect_ratio_crop",
             "instructions": "",
@@ -651,11 +709,10 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "acfe_autosync": [
-        "json"
-    ],
-    "acfe_form": 0,
-    "acfe_meta": "",
-    "acfe_note": "",
-    "modified": 1776085153
+    "acfe": {
+        "autosync": [
+            "json"
+        ]
+    },
+    "modified": 1786545567
 }

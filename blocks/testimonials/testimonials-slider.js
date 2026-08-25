@@ -104,14 +104,8 @@
     debounceTimer = window.setTimeout(runInit, 100);
   });
 
-  if (document.body) {
-    domObserver.observe(document.body, { childList: true, subtree: true });
-  } else {
-    document.addEventListener('DOMContentLoaded', function () {
-      if (document.body) {
-        domObserver.observe(document.body, { childList: true, subtree: true });
-      }
-    });
+  if (document.documentElement) {
+    domObserver.observe(document.documentElement, { childList: true, subtree: true });
   }
 
   $(window).on('resize', function () {
