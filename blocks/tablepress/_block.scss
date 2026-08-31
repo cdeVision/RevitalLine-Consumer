@@ -1,0 +1,133 @@
+/* TablePress Block */
+
+/*
+	Styles the TablePress plugin table output to match the site design.
+	Self-contained for easy migration to other themes: only the local
+	variables below reference theme variables — remap them and go.
+
+	The highlighted column (white cells + accent header) is driven by the
+	block's "Highlight Column" field, which puts a .tp-highlight-col-N
+	class on the block wrapper (N = 1..$tp-max-columns, 0 = none).
+*/
+
+// Local variables — remap these when porting to another theme
+$tp-head-bg: $primary-color;                       // header row + bottom bar (tan)
+$tp-head-color: #FFF;
+$tp-highlight-bg: $secondary-color;                  // highlighted column header (orange)
+$tp-highlight-cell-bg: #FFF;                // highlighted column body cells
+$tp-row-bg: #f7f7f7;        // odd body rows
+$tp-row-bg-alt: #FFF;       // even body rows
+$tp-border-color: rgba($color4, 0.4);       // row/column divider lines
+$tp-text-color: $font-color-base;
+$tp-radius: $border-radius;
+$tp-max-columns: 10;                        // highest column the highlight field supports
+
+.tablepress-block {
+	font-family: $font-stack-base;
+	margin-top: $spacing-content-medium;
+	
+
+	.tablepress-block-text {
+		margin-bottom: $spacing-content-medium;
+	}
+
+	table.tablepress {
+
+		// Override the TablePress 2+ default-CSS custom properties so the
+		// plugin's own striping/hover/border colors can't fight these styles.
+		--text-color: #{$tp-text-color};
+		--head-text-color: #{$tp-head-color};
+		--head-bg-color: #{$tp-head-bg};
+		--odd-text-color: #{$tp-text-color};
+		--odd-bg-color: #{$tp-row-bg};
+		--even-text-color: #{$tp-text-color};
+		--even-bg-color: #{$tp-row-bg-alt};
+		--hover-text-color: #{$tp-text-color};
+		--hover-bg-color: #{$tp-row-bg};
+		--border-color: transparent;
+
+		width: 100%;
+		margin: 0;
+		border: none;
+		border-collapse: separate;
+		border-spacing: 0;
+		border-radius: $tp-radius;
+		overflow: hidden;
+		color: $tp-text-color;
+		font-family: $font-stack-base;
+		font-size: var(--step-0);
+		line-height: var(--lh-step-0);
+
+		// Tan bar across the bottom of the table
+		border-bottom: 12px solid $tp-head-bg;
+
+		thead th {
+			font-family: $font-stack-base;
+			background: $tp-head-bg;
+			color: $tp-head-color;
+			font-weight: 300;
+			font-size: var(--step-1);
+			line-height: var(--lh-step-1);
+			text-align: left;
+			padding: px-rem(22px) px-rem(25px);
+			border: none;
+		}
+
+		tbody td {
+			font-family: $font-stack-base;
+			background: $tp-row-bg;
+			padding: px-rem(16px) px-rem(25px);
+			border: none;
+			border-top: 1px solid $tp-border-color;
+			vertical-align: middle;
+
+			// Vertical divider between columns
+			+ td {
+				border-left: 1px solid $tp-border-color;
+			}
+		}
+
+		// White stripe on even rows (TablePress .even class + nth-child fallback)
+		tbody tr.even td,
+		tbody tr:nth-child(even) td {
+			background: $tp-row-bg-alt;
+		}
+
+		// First body row sits directly under the colored header — no divider
+		tbody tr:first-child td {
+			border-top: none;
+		}
+	}
+
+	// Highlighted column, chosen per-block via the Highlight Column field
+	@for $i from 1 through $tp-max-columns {
+
+		&.tp-highlight-col-#{$i} table.tablepress {
+
+			thead th.column-#{$i} {
+				background: $tp-highlight-bg;
+			}
+
+			tbody td.column-#{$i} {
+				background: $tp-highlight-cell-bg;
+			}
+		}
+	}
+
+	// Horizontal scroll on small screens (fallback when the TablePress
+	// responsive scroll wrapper isn't active)
+	@media (max-width: $mobile-break) {
+
+		table.tablepress {
+			display: block;
+			overflow-x: auto;
+			-webkit-overflow-scrolling: touch;
+
+			thead th,
+			tbody td {
+				padding: px-rem(12px) px-rem(15px);
+				white-space: nowrap;
+			}
+		}
+	}
+}

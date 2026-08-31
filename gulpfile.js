@@ -37,12 +37,23 @@ gulp.task('sass', function () {
 });
 
 gulp.task('watch', function () {
-    gulp.watch('sass/**/*.scss', gulp.series('sass'));
-    gulp.watch('blocks/**/*.scss', gulp.series('sass'));
-    gulp.watch('./*.php', gulp.series('reload'));
-    gulp.watch('./includes/**/*.{html,php,js,css}', gulp.series('reload'));
-    gulp.watch('./blocks/*.{html,php,js,css}', gulp.series('reload'));
-    gulp.watch('./blocks/**/*.{html,php,js,css}', gulp.series('reload'));
+    gulp.watch(
+        ['sass/**/*.scss', 'blocks/**/*.scss'],
+        { ignoreInitial: true },
+        gulp.series('sass')
+    );
+
+    // Do not watch compiled CSS in the theme root — Sass already injects it
+    // via browserSync.stream(), and writing those files races the PHP watcher on Windows.
+    gulp.watch(
+        [
+            './*.php',
+            './includes/**/*.{html,php,js}',
+            './blocks/**/*.{html,php,js}'
+        ],
+        { ignoreInitial: true, ignored: ['**/*.css', '**/*.map'] },
+        gulp.series('reload')
+    );
 });
 
 gulp.task('serve', function () {
@@ -57,4 +68,4 @@ gulp.task('reload', function (done) {
     done();
 });
 
-gulp.task('default', gulp.parallel('serve','sass','watch'));
+gulp.task('default', gulp.series('sass', gulp.parallel('serve', 'watch')));

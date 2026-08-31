@@ -275,6 +275,11 @@ require get_template_directory() . '/includes/functions/posts.php';
 require get_template_directory() . '/includes/functions/gravity-forms.php';
 
 /**
+ * TablePress
+ */
+require get_template_directory() . '/includes/functions/tablepress.php';
+
+/**
  * Testimonials
  */
 require get_template_directory() . '/includes/functions/testimonials.php';
