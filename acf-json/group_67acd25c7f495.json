@@ -94,6 +94,30 @@
             "layout": "horizontal"
         },
         {
+            "key": "field_cards_image_size",
+            "label": "Card Image Height",
+            "name": "card_image_size",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Compact shows a shorter image and a larger headline.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "25",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "default": "Default",
+                "images-compact": "Compact"
+            },
+            "default_value": "default",
+            "return_format": "value",
+            "allow_null": 0,
+            "allow_in_bindings": 0,
+            "layout": "horizontal"
+        },
+        {
             "key": "field_67acd4b405a28",
             "label": "Cards",
             "name": "cards",
@@ -280,6 +304,63 @@
                     "prepend": "",
                     "append": "",
                     "parent_repeater": "field_67acd4b405a28"
+                },
+                {
+                    "key": "field_cards_card_color",
+                    "label": "Card Color",
+                    "name": "card_color",
+                    "aria-label": "",
+                    "type": "button_group",
+                    "instructions": "Optional. Overrides the color set for the whole block.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "default": "Default",
+                        "block_theme_color_1": "Green",
+                        "block_theme_color_2": "Black"
+                    },
+                    "default_value": "default",
+                    "return_format": "value",
+                    "allow_null": 0,
+                    "allow_in_bindings": 0,
+                    "layout": "horizontal",
+                    "parent_repeater": "field_67acd4b405a28"
+                },
+                {
+                    "key": "field_cards_card_icon",
+                    "label": "Icon",
+                    "name": "icon",
+                    "aria-label": "",
+                    "type": "font-awesome",
+                    "instructions": "Optional. Shown centered above the headline. Leave empty to hide.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "icon_sets": [
+                        "solid",
+                        "regular",
+                        "brands"
+                    ],
+                    "custom_icon_set": "",
+                    "default_label": "",
+                    "default_value": "",
+                    "save_format": "element",
+                    "allow_null": 1,
+                    "show_preview": 1,
+                    "enqueue_fa": 0,
+                    "allow_in_bindings": 0,
+                    "fa_live_preview": "",
+                    "choices": [],
+                    "parent_repeater": "field_67acd4b405a28"
                 }
             ]
         },
@@ -335,13 +416,13 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "allow_ai_access": false,
+    "enable_acf_abilities": true,
     "ai_description": "",
-    "acfe_autosync": [
-        "json"
-    ],
-    "acfe_form": 0,
-    "acfe_meta": "",
-    "acfe_note": "",
-    "modified": 1775080776
+    "allow_ai_access": false,
+    "modified": 1798561338,
+    "acfe": {
+        "autosync": [
+            "json"
+        ]
+    }
 }

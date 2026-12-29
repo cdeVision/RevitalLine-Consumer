@@ -97,6 +97,13 @@
                     {
                         "field": "field_67ab72c1b22c1",
                         "operator": "==",
+                        "value": "header-simple"
+                    }
+                ],
+                [
+                    {
+                        "field": "field_67ab72c1b22c1",
+                        "operator": "==",
                         "value": "header-banner-jumbo"
                     }
                 ],
@@ -471,12 +478,13 @@
     "description": "",
     "show_in_rest": 1,
     "display_title": "",
-    "allow_ai_access": false,
+    "enable_acf_abilities": true,
     "ai_description": "",
+    "allow_ai_access": false,
     "acfe": {
         "autosync": [
             "json"
         ]
     },
-    "modified": 1786461296
+    "modified": 1798557392
 }

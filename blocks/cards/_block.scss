@@ -64,8 +64,52 @@ $card-button-padding: 0 20px 20px 20px;
       padding: $card-padding;
     }
 
+    // White list text and check marks on the colored cards
+    .card-text li {
+      color: #FFF;
+      list-style: none;
+
+      &::before {
+        background-color: transparent !important;
+        filter: brightness(0) invert(1);
+      }
+    }
+
+    .card-text.has-icon {
+      padding: 30px 20px;
+      text-align: center;
+
+      .card-icon i {
+        display: block;
+        margin-bottom: 20px;
+        font-size: 60px;
+        line-height: 1;
+        color: #FFF;
+      }
+      h3 {
+        margin-top: 0;
+      }
+    }
+
     .card-button {
       padding: $card-button-padding;
+    }
+  }
+
+  // Four cards sit closer to the headline of a dark section
+  .block_background_dark &.grid-4 {
+    margin-top: 20px;
+  }
+
+  // Shorter images with a larger headline
+  &.images-compact .card-item {
+    .card-image img {
+      aspect-ratio: 60 / 26;
+    }
+
+    .card-text h3 {
+      font-size: var(--step-4);
+      line-height: var(--lh-step-4);
     }
   }
 

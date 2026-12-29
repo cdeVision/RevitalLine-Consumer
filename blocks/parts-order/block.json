@@ -1,0 +1,33 @@
+{
+    "name": "cdev/parts-order",
+    "title": "Parts Order",
+    "description": "Order table for one product line: enter a quantity for every part, then add them all to the cart at once.",
+    "icon": "cart",
+    "category": "cdev-content-blocks",
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "parts-order.php",
+        "blockVersion": 3,
+        "hideFieldsInSidebar": true
+    },
+    "example": {
+        "attributes": {
+            "mode": "preview",
+            "data": {
+                "preview": "parts_order"
+            }
+        }
+    },
+    "supports": {
+        "anchor": true,
+        "align": false,
+        "align_text": false,
+        "align_content": false,
+        "full_height": false,
+        "mode": true,
+        "multiple": false,
+        "renaming": false,
+        "example": []
+    },
+    "script": ["parts-order-js"]
+}

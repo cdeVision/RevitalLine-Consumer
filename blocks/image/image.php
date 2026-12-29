@@ -50,15 +50,20 @@ if ( $block_size == 'block_size_none' ) {
 
 $image_alt = get_field('image_alt');
 $image_caption = get_field('image_caption');
+$before_label = get_field('before_label');
+$after_label = get_field('after_label');
 
 $image_width = $image ? $image['width'] : 800;
 $image_height = $image ? $image['height'] : 400;
 ?>
 
 
-<div class="image-block <?php get_block_options();?>" <?php render_block_anchor(); ?>>
+<div class="image-block <?php echo ($before_label || $after_label) ? 'before-after ' : ''; ?><?php get_block_options();?>" <?php render_block_anchor(); ?>>
 
     <img src="<?php echo esc_url($image_url); ?>" width="<?php echo esc_attr($image_width);?>" height="<?php echo esc_attr($image_height);?>" alt="<?php echo esc_attr($image_alt); ?>" />
+    <?php if( $before_label || $after_label ) { ?>
+    <p class="image-labels"><span><?php echo esc_html($before_label); ?></span><span><?php echo esc_html($after_label); ?></span></p>
+    <?php } ?>
     <?php if( $image_caption ) { ?>
     <p class="small-text caption"><?php echo wp_kses_post($image_caption); ?></p>
     <?php } ?>

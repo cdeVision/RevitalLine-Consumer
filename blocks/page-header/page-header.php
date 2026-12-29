@@ -72,6 +72,8 @@ if ($header_style == 'header-slideshow' && !have_rows('banner_slideshow')){
                 <?php if (in_array($header_style, ['header-banner-jumbo', 'header-video', 'header-slideshow'])): ?>
                     <?php the_field('banner_text'); ?>
                     <?php displayShowLink("p", false, "none"); ?>
+                <?php elseif ($header_style == 'header-simple'): ?>
+                    <?php the_field('banner_text'); ?>
                 <?php endif; ?>
             </div>
         </div>

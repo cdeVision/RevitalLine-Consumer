@@ -80,6 +80,7 @@
 
   .testimonial-footer {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: flex-start; // stars on name baseline
     gap: 16px;

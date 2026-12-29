@@ -280,6 +280,13 @@ require get_template_directory() . '/includes/functions/gravity-forms.php';
 require get_template_directory() . '/includes/functions/tablepress.php';
 
 /**
+ * WooCommerce
+ */
+if ( class_exists( 'WooCommerce' ) ) {
+	require get_template_directory() . '/includes/functions/woocommerce.php';
+}
+
+/**
  * Testimonials
  */
 require get_template_directory() . '/includes/functions/testimonials.php';

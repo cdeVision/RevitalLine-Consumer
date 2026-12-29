@@ -1,12 +1,13 @@
 /* Home header */
 
 $home-header-background-color: $color5;
-$home-header-margin-bottom: $spacing-content-large;
+$home-header-margin-bottom: $spacing-content-medium;
 $home-header-small-height: 200px;
 $home-header-large-height: 600px;
 $home-header-large-mobile-height: 250px;
 $home-banner-text-padding: 0;
-$home-banner-text-max-width: 600px;
+$home-banner-text-max-width: 640px;
+$home-banner-paragraph-max-width: 504px;
 $home-header-gradient-start: #0e0e0e;
 $home-header-gradient-end: rgba(14, 14, 14, 0.15);
 $home-header-gradient-full-bleed-break: 650px;
@@ -33,17 +34,12 @@ $home-header-gradient-full-bleed-break: 650px;
         .h1 {
             font-size: var(--step-8);
             line-height: var(--lh-step-8);
-            border-top: 2px solid $primary-color;
-            border-bottom: 2px solid $primary-color;
-            padding-top: 10px;
-            padding-bottom: 15px;
+            margin: 0;
         }
 
         p {
-            font-size: var(--step-3);
-            line-height: var(--lh-step-3);
-            font-weight: 700;
-            margin: 20px 0;
+            max-width: $home-banner-paragraph-max-width;
+            margin: 10px 0;
         }
     }
 
@@ -132,7 +128,8 @@ $home-header-gradient-full-bleed-break: 650px;
                     }
                 }
 
-                img {
+                img,
+                video {
                     position: absolute;
                     top: 0;
                     left: 0;
@@ -146,6 +143,13 @@ $home-header-gradient-full-bleed-break: 650px;
                         position: relative;
                         height: $home-header-large-mobile-height;
                         flex-shrink: 0;
+                    }
+                }
+
+                // Video covers the image, which stays behind it as the loading picture
+                @media (max-width: $mobile-break) {
+                    video {
+                        position: absolute;
                     }
                 }
 

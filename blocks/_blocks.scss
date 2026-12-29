@@ -30,6 +30,9 @@
 	// Columns
 	@import 'columns/block';
 
+	// Columns Two Flexible
+	@import 'columns-two-flexible/block';
+
 	// Form Columns (folder prefixed with _ — hidden from inserter)
 	@import '_form-columns/block';
 
@@ -62,6 +65,9 @@
 
 	// Page Header
 	@import 'page-header/block';
+
+	// Parts Order
+	@import 'parts-order/block';
 
 	// Quote
 	@import 'quote/block';

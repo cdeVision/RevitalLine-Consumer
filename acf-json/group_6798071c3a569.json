@@ -200,6 +200,48 @@
             "new_lines": ""
         },
         {
+            "key": "field_image_before_label",
+            "label": "Before Label",
+            "name": "before_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Optional. Shows under the left half of a before and after image.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_image_after_label",
+            "label": "After Label",
+            "name": "after_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Optional. Shows under the right half of a before and after image.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
             "key": "field_6798071c5407b",
             "label": "Block Options",
             "name": "options",
@@ -247,13 +289,13 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "allow_ai_access": false,
+    "enable_acf_abilities": true,
     "ai_description": "",
-    "acfe_autosync": [
-        "json"
-    ],
-    "acfe_form": 0,
-    "acfe_meta": "",
-    "acfe_note": "",
-    "modified": 1775080778
+    "allow_ai_access": false,
+    "modified": 1798561338,
+    "acfe": {
+        "autosync": [
+            "json"
+        ]
+    }
 }

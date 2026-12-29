@@ -17,6 +17,23 @@
 
 defined( 'ABSPATH' ) || exit;
 
+// Main shop page: show the Shop page's own blocks, so the landing page is edited in WordPress.
+// Product searches and other archives keep the standard product list below.
+$shop_page = is_shop() && ! is_search() ? get_post( wc_get_page_id( 'shop' ) ) : null;
+if ( $shop_page && has_blocks( $shop_page ) ) {
+	global $post;
+	$post = $shop_page; // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
+	setup_postdata( $post );
+
+	get_header();
+	include get_template_directory() . '/page-inc-content-start.php';
+	the_content();
+	include get_template_directory() . '/page-inc-content-end.php';
+	wp_reset_postdata();
+	get_footer();
+	return;
+}
+
 get_header();?>
 
 

@@ -31,6 +31,11 @@ $title_tag = 'h2';
                     ?>
                         <div class="slide">
                             <img src="<?php echo esc_url(get_sub_field('image')); ?>" width="1980" height="600" alt="<?php echo esc_attr(get_sub_field('image_alt')); ?>">
+                            <?php if ($slide_video = get_sub_field('video')): ?>
+                                <video width="1980" height="600" autoplay muted loop playsinline aria-hidden="true">
+                                    <source src="<?php echo esc_url($slide_video); ?>" type="video/mp4">
+                                </video>
+                            <?php endif; ?>
                             <div class="wrapper inner_alignwide">
                                 <div class="header-banner-text">
                                     <<?php echo $title_tag; ?> class="h1"><?php echo $slide_headline; ?></<?php echo $title_tag; ?>>
@@ -40,7 +45,7 @@ $title_tag = 'h2';
                                     $link_url   = get_sub_field('link_url');
                                     if ($link_title && $link_url):
                                     ?>
-                                        <a href="<?php echo esc_url($link_url); ?>" class="box"><?php echo esc_html($link_title); ?></a>
+                                        <a href="<?php echo esc_url($link_url); ?>" class="box<?php echo get_sub_field('link_cart') ? ' cart' : ''; ?>"><?php echo esc_html($link_title); ?></a>
                                     <?php endif; ?>
                                 </div>
                             </div>

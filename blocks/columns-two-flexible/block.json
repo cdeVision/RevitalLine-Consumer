@@ -1,0 +1,32 @@
+{
+    "name": "cdev/columns-two-flexible",
+    "title": "Columns Two Flexible",
+    "description": "Place blocks side by side in two columns.",
+    "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" fill=\"#000000\" viewBox=\"0 0 256 256\"><path d=\"M104,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16h56a16,16,0,0,0,16-16V48A16,16,0,0,0,104,32Zm0,176H48V48h56ZM208,32H152a16,16,0,0,0-16,16V208a16,16,0,0,0,16,16h56a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32Zm0,176H152V48h56Z\"></path></svg>",
+    "category": "cdev-content-blocks",
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "columns-two-flexible.php",
+        "blockVersion": 3,
+        "hideFieldsInSidebar": true
+    },
+    "example": {
+        "attributes": {
+            "mode": "preview",
+            "data": {
+                "preview": "columns_two_flexible"
+            }
+        }
+    },
+    "supports": {
+        "anchor": true,
+        "align": false,
+        "align_text": false,
+        "align_content": false,
+        "full_height": false,
+        "mode": true,
+        "multiple": true,
+        "renaming": false,
+        "example": []
+    }
+}

@@ -1,0 +1,35 @@
+/* Columns Two Flexible Block */
+
+.columns-two-flexible-block {
+  > .acf-innerblocks-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+    align-items: start;
+    gap: 0 80px;
+
+    > * {
+      min-width: 0;
+      margin-block: 0;
+    }
+  }
+
+  .columns-two-flexible-block__column > .acf-innerblocks-container {
+    > * {
+      max-inline-size: 100%;
+    }
+    > *:first-child {
+      margin-top: 0;
+    }
+  }
+
+  .image-block {
+    margin-block: 0;
+  }
+  .cards-grid {
+    --grid-min-col-size: 180px;
+    margin-block: 30px;
+  }
+  .accordiontitle {
+    padding-inline: 0;
+  }
+}

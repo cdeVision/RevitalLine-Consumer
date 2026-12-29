@@ -14,6 +14,22 @@
         overflow: hidden;
     }
 
+    &.before-after {
+        margin-block: 35px 24px;
+    }
+
+    // Before and after labels, centered under each half of the comparison photo
+    .image-labels {
+        display: grid;
+        grid-template-columns: 51% 39%;
+        margin-block: 12px 0;
+        font-size: 14px;
+        line-height: 22px;
+        font-weight: 800;
+        text-transform: uppercase;
+        text-align: center;
+    }
+
 
 }
 

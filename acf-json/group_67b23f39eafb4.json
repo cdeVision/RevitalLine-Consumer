@@ -151,6 +151,28 @@
                     "parent_repeater": "field_67b23f3a13a8c"
                 },
                 {
+                    "key": "field_home_header_link_cart",
+                    "label": "Cart Icon on Button",
+                    "name": "link_cart",
+                    "aria-label": "",
+                    "type": "true_false",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "message": "",
+                    "default_value": 0,
+                    "allow_in_bindings": 0,
+                    "ui_on_text": "",
+                    "ui_off_text": "",
+                    "ui": 1,
+                    "parent_repeater": "field_67b23f3a13a8c"
+                },
+                {
                     "key": "field_67b23f3a2e9c4",
                     "label": "Image",
                     "name": "image",
@@ -200,6 +222,29 @@
                     "placeholder": "",
                     "prepend": "",
                     "append": "",
+                    "parent_repeater": "field_67b23f3a13a8c"
+                },
+                {
+                    "key": "field_home_header_video",
+                    "label": "Video",
+                    "name": "video",
+                    "aria-label": "",
+                    "type": "file",
+                    "instructions": "Optional. Upload MP4 video. Size 1980px X 600px. The image above shows until the video loads.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "uploader": "",
+                    "return_format": "url",
+                    "min_size": "",
+                    "max_size": "",
+                    "mime_types": "mp4",
+                    "allow_in_bindings": 0,
+                    "library": "all",
                     "parent_repeater": "field_67b23f3a13a8c"
                 }
             ]
@@ -262,13 +307,13 @@
     "description": "",
     "show_in_rest": 1,
     "display_title": "",
-    "allow_ai_access": false,
+    "enable_acf_abilities": true,
     "ai_description": "",
-    "acfe_autosync": [
-        "json"
-    ],
-    "acfe_form": 0,
-    "acfe_meta": "",
-    "acfe_note": "",
-    "modified": 1775675006
+    "allow_ai_access": false,
+    "modified": 1798561338,
+    "acfe": {
+        "autosync": [
+            "json"
+        ]
+    }
 }

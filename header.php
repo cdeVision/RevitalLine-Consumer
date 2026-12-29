@@ -198,6 +198,8 @@ if ( $alert_show ){ // If Alert bar is active
             <?php endif; ?>
     </div><!-- .site-branding -->
 
+    <?php if ( function_exists( 'cdev_header_shop_links' ) ) { cdev_header_shop_links(); } ?>
+
     <div class="nav-panel">
 
     <nav id="site-navigation" class="primary-navigation">

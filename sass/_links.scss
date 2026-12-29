@@ -66,7 +66,7 @@ a.box:visited {
 	font-weight: inherit;
 }
 a.box:after,
-.primary-menu .menu-item.rep a:after {
+.primary-menu .menu-item.rep a:before {
     font-size: 14px;
     content: "\f054";
 		padding-left: 6px;
@@ -115,10 +115,25 @@ a.box.loc:after {
   content: "\f3c5";
 }
 
-.primary-menu .menu-item.rep a:after {
+.primary-menu .menu-item.rep a:before {
   font-size: 14px;
-	padding-left: 8px;
+	padding: 0 8px 0 0;
   content: "\f07a";
+}
+
+a.box.cart {
+  padding: 12px 20px;
+  font-size: 17px;
+}
+a.box.cart:before {
+  font-size: 17px;
+  padding-right: 8px;
+  content: "\f07a";
+
+  @include awesome-icon;
+}
+a.box.cart:after {
+  display: none;
 }
 
 a.box.down:after {

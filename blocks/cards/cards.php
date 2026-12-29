@@ -82,6 +82,7 @@ if($block_background_image) {
             $card_columns,
             $has_images ? 'has-images' : '',
             $has_buttons ? 'has-buttons' : '',
+            get_field('card_image_size') === 'images-compact' ? 'images-compact' : '',
         ]);
     ?>
         <div class="cards-grid <?php echo esc_attr(implode(' ', $grid_classes)); ?>">
@@ -92,14 +93,19 @@ if($block_background_image) {
                 $image = !empty($card['image']) ? $card['image'] : '';
                 $image_alt = $card['image_alt'] ?: '';
                 $show_link = $card['show_link'] ?: false;
+                $icon = !empty($card['icon']) ? $card['icon'] : '';
+                $card_color = !empty($card['card_color']) && $card['card_color'] !== 'default' ? $card['card_color'] : $card_background;
             ?>
-                <div class="card-item <?php echo esc_attr($card_background); ?>">
+                <div class="card-item <?php echo esc_attr($card_color); ?>">
                     <?php if ($image) : ?>
                     <div class="card-image">
                         <img src="<?php echo esc_url($image); ?>" width="600" height="400" alt="<?php echo esc_attr($image_alt); ?>">
                     </div>
                     <?php endif; ?>
-                    <div class="card-text clear-both">
+                    <div class="card-text clear-both<?php echo $icon ? ' has-icon' : ''; ?>">
+                        <?php if ($icon) : ?>
+                        <div class="card-icon"><?php echo wp_kses_post($icon); ?></div>
+                        <?php endif; ?>
                         <h3 class="h5"><?php echo $headline; ?></h3>
                         <?php echo wp_kses_post($text); ?>
                     </div>

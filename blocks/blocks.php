@@ -31,6 +31,9 @@ function cdev_register_block_scripts() {
 	wp_register_script( 'accordion-js', get_template_directory_uri() . '/blocks/accordion/accordion.js', array( 'jquery' ), '', true );
 	wp_register_script( 'gallery-js', get_template_directory_uri() . '/blocks/gallery/gallery.js', array( 'jquery' ), '', true );
 
+	// Parts Order
+	wp_register_script( 'parts-order-js', get_template_directory_uri() . '/blocks/parts-order/parts-order.js', array( 'jquery' ), '', true );
+
 	// Resources Center (AJAX load more)
 	wp_register_script( 'resources-center-js', get_template_directory_uri() . '/blocks/resources-center/resources-center.js', array( 'jquery' ), '', true );
 	wp_localize_script( 'resources-center-js', 'cdev_resources_params', array(
@@ -596,6 +599,10 @@ function cdev_block_admin_styles() {
             display: none !important;
         }
 
+        /* Hide the tips at the bottom of the block list */
+        .block-editor-inserter__tips {
+            display: none !important;
+        }
         .block-editor-inserter__search {
             display: none !important;
         }
