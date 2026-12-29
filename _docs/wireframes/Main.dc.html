@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cart landing page wireframe</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#1f2933;background:#fff}
+a{color:#1f2933}a:hover{color:#000}
+summary::-webkit-details-marker{display:none}
+</style>
+</helmet>
+<div style="min-height:1900px;box-sizing:border-box;display:flex;flex-direction:column">
+
+<header style="border-bottom:1px solid #cbd2d9;background:#f5f7fa">
+<div style="max-width:1200px;margin:0 auto;padding:16px 32px;display:flex;flex-wrap:wrap;align-items:center;gap:24px">
+<div style="width:160px;height:40px;background:#cbd2d9;display:flex;align-items:center;justify-content:center;font-size:13px;color:#323f4b">LOGO</div>
+<nav style="display:flex;flex-wrap:wrap;gap:24px;flex:1;font-size:15px">
+<a href="#lines">Product lines</a><a href="#measure">How to measure</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+</nav>
+<a href="#cart" style="padding:10px 18px;border:2px solid #1f2933;font-size:15px;font-weight:600;text-decoration:none">Cart (0)</a>
+</div>
+</header>
+
+<section style="max-width:1200px;margin:0 auto;padding:56px 32px;display:flex;flex-wrap:wrap;gap:48px;align-items:center;width:100%;box-sizing:border-box">
+<div style="flex:1 1 440px;display:flex;flex-direction:column;gap:20px">
+<h1 style="margin:0;font-size:44px;line-height:1.1">[Headline: new covers for old baseboard heaters]</h1>
+<p style="margin:0;font-size:18px;line-height:1.5;color:#3e4c59">[2–3 sentences: what the covers are, that they slip over the existing baseboard, and that you can order every part for a room in one place.]</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a href="#lines" style="padding:14px 24px;background:#1f2933;color:#fff;font-weight:600;text-decoration:none">Choose your product line</a>
+<a href="#measure" style="padding:14px 24px;border:2px solid #1f2933;font-weight:600;text-decoration:none">How to measure</a>
+</div>
+</div>
+<div style="flex:1 1 440px;height:340px;background:#dfe3e8;display:flex;align-items:center;justify-content:center;color:#3e4c59;font-size:15px">HERO IMAGE: finished room with covers installed</div>
+</section>
+
+<section id="lines" style="background:#f5f7fa;border-top:1px solid #cbd2d9;border-bottom:1px solid #cbd2d9">
+<div style="max-width:1200px;margin:0 auto;padding:56px 32px;display:flex;flex-direction:column;gap:28px">
+<h2 style="margin:0;font-size:30px">Pick a product line</h2>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px">
+
+<div style="background:#fff;border:1px solid #9aa5b1;display:flex;flex-direction:column">
+<div style="height:260px;background:#dfe3e8;display:flex;align-items:center;justify-content:center;color:#3e4c59;font-size:15px">REVITALLINE IMAGE</div>
+<div style="padding:28px;display:flex;flex-direction:column;gap:14px">
+<h3 style="margin:0;font-size:26px">RevitalLine</h3>
+<p style="margin:0;font-size:16px;line-height:1.5;color:#3e4c59">Slip-over aluminum covers for standard baseboard up to 8-1/2" H x 3" D.</p>
+<ul style="margin:0;padding-left:20px;font-size:15px;line-height:1.7"><li>Covers 2 ft to 8 ft</li><li>Rust-proof extruded aluminum</li><li>Brite White finish</li></ul>
+<div style="font-size:14px;color:#52606d">Includes: covers, end caps, corners, filler sleeves</div>
+<a href="ProductLine.dc.html" style="align-self:flex-start;padding:14px 24px;background:#1f2933;color:#fff;font-weight:600;text-decoration:none">Build your order</a>
+</div>
+</div>
+
+<div style="background:#fff;border:1px solid #9aa5b1;display:flex;flex-direction:column">
+<div style="height:260px;background:#dfe3e8;display:flex;align-items:center;justify-content:center;color:#3e4c59;font-size:15px">REVITALLINE XL IMAGE</div>
+<div style="padding:28px;display:flex;flex-direction:column;gap:14px">
+<h3 style="margin:0;font-size:26px">RevitalLine XL</h3>
+<p style="margin:0;font-size:16px;line-height:1.5;color:#3e4c59">Slip-over aluminum covers for taller baseboard, up to 8-15/16" H.</p>
+<ul style="margin:0;padding-left:20px;font-size:15px;line-height:1.7"><li>Covers 2 ft to 8 ft</li><li>Rust-proof extruded aluminum</li><li>Brite White finish</li></ul>
+<div style="font-size:14px;color:#52606d">Includes: covers, end caps, corners, filler sleeves</div>
+<a href="ProductLineXL.dc.html" style="align-self:flex-start;padding:14px 24px;background:#1f2933;color:#fff;font-weight:600;text-decoration:none">Build your order</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section style="max-width:1200px;margin:0 auto;padding:56px 32px;width:100%;box-sizing:border-box;display:flex;flex-direction:column;gap:28px">
+<h2 style="margin:0;font-size:30px">How ordering works</h2>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px">
+<div style="display:flex;flex-direction:column;gap:8px"><div style="font-size:14px;font-weight:700;color:#52606d">STEP 1</div><h3 style="margin:0;font-size:20px">Measure each wall</h3><p style="margin:0;font-size:15px;line-height:1.5;color:#3e4c59">Measure every straight run of baseboard. Count the inside corners, outside corners and open ends in the room.</p></div>
+<div style="display:flex;flex-direction:column;gap:8px"><div style="font-size:14px;font-weight:700;color:#52606d">STEP 2</div><h3 style="margin:0;font-size:20px">Pick your parts</h3><p style="margin:0;font-size:15px;line-height:1.5;color:#3e4c59">On one page, choose covers, end caps, corners and filler sleeves. Plan one end cap for each open end.</p></div>
+<div style="display:flex;flex-direction:column;gap:8px"><div style="font-size:14px;font-weight:700;color:#52606d">STEP 3</div><h3 style="margin:0;font-size:20px">Add all to cart</h3><p style="margin:0;font-size:15px;line-height:1.5;color:#3e4c59">Check out once. Your order ships from our fulfillment partner. [shipping time and cost to confirm]</p></div>
+</div>
+</section>
+
+<section id="measure" style="background:#f5f7fa;border-top:1px solid #cbd2d9">
+<div style="max-width:1200px;margin:0 auto;padding:56px 32px;display:flex;flex-wrap:wrap;gap:48px">
+<div style="flex:1 1 440px;display:flex;flex-direction:column;gap:20px">
+<h2 style="margin:0;font-size:30px">Will it fit my baseboard?</h2>
+<div style="height:200px;background:#dfe3e8;display:flex;align-items:center;justify-content:center;color:#3e4c59;font-size:15px">DIAGRAM: measuring height and depth</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
+<div style="background:#fff;border:1px solid #9aa5b1;padding:16px;display:flex;flex-direction:column;gap:6px"><div style="font-size:16px;font-weight:700">RevitalLine</div><div style="font-size:15px;color:#3e4c59">Up to 8-1/2" high<br>Up to 3" deep</div></div>
+<div style="background:#fff;border:1px solid #9aa5b1;padding:16px;display:flex;flex-direction:column;gap:6px"><div style="font-size:16px;font-weight:700">RevitalLine XL</div><div style="font-size:15px;color:#3e4c59">Up to 8-15/16" high<br>[depth to confirm]</div></div>
+</div>
+<p style="margin:0;font-size:16px;line-height:1.5;color:#3e4c59">Covers slip over your existing back panel. Measure the height of your baseboard and pick the line that fits.</p>
+<ul style="margin:0;padding-left:20px;font-size:15px;line-height:1.7;color:#3e4c59"><li>Measure height from the top of the back panel to the floor side of the element bracket.</li><li>Measure each wall run separately.</li><li>A gap between sections can be covered with a filler sleeve.</li></ul>
+<a href="#guide" style="align-self:flex-start;font-weight:600">Download the measuring guide (PDF)</a>
+</div>
+<div id="faq" style="flex:1 1 440px;display:flex;flex-direction:column;gap:0">
+<h2 style="margin:0 0 16px;font-size:30px">Questions</h2>
+<details style="border-top:1px solid #9aa5b1;padding:0"><summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;padding:10px 0;cursor:pointer;list-style:none;font-size:16px;font-weight:600"><span>Which line fits my baseboard?</span><span aria-hidden="true" style="font-size:22px;font-weight:400">+</span></summary><div style="padding:0 0 14px;font-size:14px;color:#52606d">[Answer]</div></details>
+<details style="border-top:1px solid #9aa5b1;padding:0"><summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;padding:10px 0;cursor:pointer;list-style:none;font-size:16px;font-weight:600"><span>Do I have to remove my old cover?</span><span aria-hidden="true" style="font-size:22px;font-weight:400">+</span></summary><div style="padding:0 0 14px;font-size:14px;color:#52606d">[Answer]</div></details>
+<details style="border-top:1px solid #9aa5b1;padding:0"><summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;padding:10px 0;cursor:pointer;list-style:none;font-size:16px;font-weight:600"><span>How do I cover a gap between two sections?</span><span aria-hidden="true" style="font-size:22px;font-weight:400">+</span></summary><div style="padding:0 0 14px;font-size:14px;color:#52606d">[Answer]</div></details>
+<details style="border-top:1px solid #9aa5b1;padding:0"><summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;padding:10px 0;cursor:pointer;list-style:none;font-size:16px;font-weight:600"><span>How many end caps do I need?</span><span aria-hidden="true" style="font-size:22px;font-weight:400">+</span></summary><div style="padding:0 0 14px;font-size:14px;color:#52606d">[Answer]</div></details>
+<details style="border-top:1px solid #9aa5b1; border-bottom:1px solid #9aa5b1;padding:0"><summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;padding:10px 0;cursor:pointer;list-style:none;font-size:16px;font-weight:600"><span>Shipping and returns</span><span aria-hidden="true" style="font-size:22px;font-weight:400">+</span></summary><div style="padding:0 0 14px;font-size:14px;color:#52606d">[Answer]</div></details>
+</div>
+</div>
+</section>
+
+<footer id="contact" style="margin-top:auto;background:#1f2933;color:#fff">
+<div style="max-width:1200px;margin:0 auto;padding:40px 32px;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;font-size:15px">
+<div>[Company name / address / phone]</div>
+<div style="display:flex;gap:24px"><span>Shipping &amp; returns</span><span>Warranty</span><span>Contact</span></div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

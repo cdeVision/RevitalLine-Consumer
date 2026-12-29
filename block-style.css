@@ -1,7 +1,8 @@
 @charset "UTF-8";
 /*
 Theme Admin Block Styles
-*/ /*
+*/
+/*
 AFTER SETTING UP VARIABLES FOR A NEW PROJECT:
 Copy the prompt below into Copilot Chat to update the AI doc files:
 
@@ -138,8 +139,8 @@ p, h1, h2, h3, h4, h5, h6 {
     scroll-behavior: auto;
   }
   *,
-*::before,
-*::after {
+  *::before,
+  *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
@@ -245,11 +246,11 @@ h6 a {
 /* Mobile */
 @media (max-width: 767px) {
   h1 br,
-h2 br,
-h3 br,
-h4 br,
-h5 br,
-h6 br {
+  h2 br,
+  h3 br,
+  h4 br,
+  h5 br,
+  h6 br {
     display: none;
   }
 }
@@ -1288,23 +1289,23 @@ p.gform_required_legend {
 }
 @media (max-width: 1000px) {
   .block_ul_three ul,
-.block_ul_four ul {
+  .block_ul_four ul {
     -moz-columns: 2;
          columns: 2;
   }
 }
 @media (max-width: 700px) {
   .block_ul_two ul,
-.block_ul_three ul,
-.block_ul_four ul {
+  .block_ul_three ul,
+  .block_ul_four ul {
     -moz-columns: 1;
          columns: 1;
     -moz-column-gap: 0;
          column-gap: 0;
   }
   .block_ul_two ul li,
-.block_ul_three ul li,
-.block_ul_four ul li {
+  .block_ul_three ul li,
+  .block_ul_four ul li {
     -moz-column-break-inside: auto;
          break-inside: auto;
   }
@@ -1400,7 +1401,7 @@ p.gform_required_legend {
 }
 @media (max-width: 1270px) {
   .block_background_light,
-.block_background_dark {
+  .block_background_dark {
     padding: 50px 20px;
   }
 }
@@ -1740,6 +1741,13 @@ p.gform_required_legend {
   --grid-max-col-count: 3;
   --grid-min-col-size: 280px;
   --grid-gap: 30px;
+}
+@media (max-width: 767px) {
+  .cards-grid {
+    --grid-gap: 20px;
+  }
+}
+.cards-grid {
   /* calculations, do not touch */
   --grid-col-size-calc: calc(
     (100% - var(--grid-gap) * var(--grid-max-col-count)) /
@@ -1753,11 +1761,6 @@ p.gform_required_legend {
   grid-template-columns: repeat(auto-fit, minmax(var(--grid-col-min-size-calc), 1fr));
   grid-gap: var(--grid-gap);
   margin-block: 50px;
-}
-@media (max-width: 767px) {
-  .cards-grid {
-    --grid-gap: 20px;
-  }
 }
 .cards-grid.grid-2 {
   --grid-max-col-count: 2;
@@ -2023,7 +2026,8 @@ p.gform_required_legend {
   display: none;
 }
 
-/*	Heading Block  */ /*	Heading Intro Block  */
+/*	Heading Block  */
+/*	Heading Intro Block  */
 .heading-intro-box {
   margin-block-end: 80px;
 }
@@ -2147,14 +2151,16 @@ p.gform_required_legend {
 }
 .highlight-box .grid {
   --gap: 30px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--gap);
 }
 @media (max-width: 640px) {
   .highlight-box .grid {
     --gap: 20px;
   }
+}
+.highlight-box .grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
 }
 .highlight-box .grid img {
   width: 100%;
@@ -3356,7 +3362,7 @@ p.gform_required_legend {
     -webkit-overflow-scrolling: touch;
   }
   .tablepress-block table.tablepress thead th,
-.tablepress-block table.tablepress tbody td {
+  .tablepress-block table.tablepress tbody td {
     padding: 0.75rem 0.9375rem;
     white-space: nowrap;
   }
@@ -3479,7 +3485,6 @@ p.gform_required_legend {
   opacity: 0;
   transition-duration: 0.25s;
   margin: 0 !important;
-  /* Arrows */
 }
 .testimonials-slider.slick-initialized {
   opacity: 1;
@@ -3507,6 +3512,9 @@ p.gform_required_legend {
   align-self: stretch;
   width: 100%;
   height: auto !important;
+}
+.testimonials-slider {
+  /* Arrows */
 }
 .testimonials-slider .slick-prev,
 .testimonials-slider .slick-next {

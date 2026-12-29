@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Product line page wireframe</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#1f2933;background:#fff}
+a{color:#1f2933}a:hover{color:#000}
+</style>
+</helmet>
+<div style="min-height:2250px;box-sizing:border-box;display:flex;flex-direction:column">
+
+<header style="border-bottom:1px solid #cbd2d9;background:#f5f7fa">
+<div style="max-width:1200px;margin:0 auto;padding:16px 32px;display:flex;flex-wrap:wrap;align-items:center;gap:24px">
+<div style="width:160px;height:40px;background:#cbd2d9;display:flex;align-items:center;justify-content:center;font-size:13px;color:#323f4b">LOGO</div>
+<nav style="display:flex;flex-wrap:wrap;gap:24px;flex:1;font-size:15px">
+<a href="Main.dc.html">Product lines</a><a href="#measure">How to measure</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+</nav>
+<a href="#cart" style="padding:10px 18px;border:2px solid #1f2933;font-size:15px;font-weight:600;text-decoration:none">Cart (0)</a>
+</div>
+</header>
+
+<div style="max-width:1200px;margin:0 auto;padding:20px 32px 0;width:100%;box-sizing:border-box;font-size:14px;color:#52606d"><a href="Main.dc.html">Home</a> / RevitalLine</div>
+
+<section style="max-width:1200px;margin:0 auto;padding:24px 32px;width:100%;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+<div style="flex:1 1 360px;height:240px;background:#dfe3e8;display:flex;align-items:center;justify-content:center;color:#3e4c59;font-size:15px">LINE IMAGE / PARTS DIAGRAM</div>
+<div style="flex:2 1 520px;display:flex;flex-direction:column;gap:12px">
+<h1 style="margin:0;font-size:38px">RevitalLine</h1>
+<p style="margin:0;font-size:17px;line-height:1.5;color:#3e4c59">Slip-over aluminum covers in Brite White for baseboard up to 8-1/2" H x 3" D. Enter a quantity for every part you need. [Final copy.]</p>
+<div style="display:flex;flex-wrap:wrap;gap:20px;font-size:14px"><a href="#measure">How to measure</a><a href="#guide">Installation guide (PDF)</a><a href="ProductLineXL.dc.html">Taller baseboard? See RevitalLine XL</a></div>
+</div>
+</section>
+
+<main style="max-width:1200px;margin:0 auto;padding:8px 32px 56px;width:100%;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start">
+
+<div style="flex:999 1 620px;min-width:0;display:flex;flex-direction:column;gap:16px">
+
+<div style="display:flex;flex-wrap:wrap;gap:8px">
+<a href="#all" style="padding:10px 16px;background:#1f2933;color:#fff;font-size:14px;font-weight:600;text-decoration:none">All parts</a>
+<a href="#lengths" style="padding:10px 16px;border:1px solid #7b8794;font-size:14px;text-decoration:none">Covers</a>
+<a href="#caps" style="padding:10px 16px;border:1px solid #7b8794;font-size:14px;text-decoration:none">End caps</a>
+<a href="#corners" style="padding:10px 16px;border:1px solid #7b8794;font-size:14px;text-decoration:none">Corners</a>
+<a href="#acc" style="padding:10px 16px;border:1px solid #7b8794;font-size:14px;text-decoration:none">Filler sleeves</a>
+<a href="#plate" style="padding:10px 16px;border:1px solid #7b8794;font-size:14px;text-decoration:none">Accessories</a>
+</div>
+
+<div style="border:1px solid #9aa5b1;overflow-x:auto">
+<div style="min-width:620px">
+<div style="display:grid;grid-template-columns:64px minmax(0,1fr) 110px 100px 140px;gap:12px;padding:10px 16px;background:#e4e7eb;font-size:13px;font-weight:700;color:#323f4b">
+<div></div><div>Part</div><div>SKU</div><div>Price</div><div>Qty</div>
+</div>
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="4">
+<div>
+<div style="padding:10px 16px;background:#f5f7fa;border-top:1px solid #9aa5b1;font-size:14px;font-weight:700">{{g.name}}</div>
+<sc-for list="{{g.rows}}" as="r" hint-placeholder-count="3">
+<div style="display:grid;grid-template-columns:64px minmax(0,1fr) 110px 100px 140px;gap:12px;padding:12px 16px;border-top:1px solid #cbd2d9;align-items:center;font-size:15px">
+<div style="width:56px;height:40px;background:#dfe3e8"></div>
+<div><div style="font-weight:600">{{r.name}}</div><div style="font-size:13px;color:#52606d">{{r.note}}</div></div>
+<div style="font-size:14px;color:#3e4c59">{{r.sku}}</div>
+<div>{{r.price}}</div>
+<div style="display:flex;align-items:center;gap:4px">
+<button type="button" aria-label="Decrease quantity" style="width:44px;height:44px;border:1px solid #7b8794;background:#fff;font-size:18px">−</button>
+<input type="text" aria-label="Quantity" value="{{r.qty}}" style="width:44px;height:44px;border:1px solid #7b8794;text-align:center;font-size:15px;box-sizing:border-box">
+<button type="button" aria-label="Increase quantity" style="width:44px;height:44px;border:1px solid #7b8794;background:#fff;font-size:18px">+</button>
+</div>
+</div>
+</sc-for>
+</div>
+</sc-for>
+</div>
+</div>
+
+</div>
+
+<aside style="flex:1 1 300px;position:sticky;top:16px;border:2px solid #1f2933;padding:24px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box">
+<h2 style="margin:0;font-size:20px">Your order</h2>
+<div style="font-size:14px;color:#52606d">RevitalLine, Brite White</div>
+<sc-for list="{{summary}}" as="s" hint-placeholder-count="4">
+<div style="display:flex;justify-content:space-between;gap:12px;font-size:15px;border-top:1px solid #cbd2d9;padding-top:10px"><span>{{s.qty}} × {{s.name}}</span><span>{{s.price}}</span></div>
+</sc-for>
+<div style="display:flex;justify-content:space-between;border-top:2px solid #1f2933;padding-top:12px;font-size:18px;font-weight:700"><span>Total</span><span>{{total}}</span></div>
+<button type="button" style="height:52px;background:#1f2933;color:#fff;font-size:16px;font-weight:600;border:0">Add all to cart</button>
+<div style="font-size:13px;color:#52606d;line-height:1.5">[Shipping note. Orders ship from the fulfillment partner.]</div>
+</aside>
+
+</main>
+
+<footer id="contact" style="margin-top:auto;background:#1f2933;color:#fff">
+<div style="max-width:1200px;margin:0 auto;padding:40px 32px;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;font-size:15px">
+<div>[Company name / address / phone]</div>
+<div style="display:flex;gap:24px"><span>Shipping &amp; returns</span><span>Warranty</span><span>Contact</span></div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2250}}'>
+class Component extends DCLogic {
+renderVals() {
+const groups = [
+{
+"name": "Covers",
+"rows": [
+{
+"name": "2 ft cover",
+"note": "Brite White · priced per ft",
+"sku": "57061000020",
+"price": "$64.42",
+"qty": "0"
+},
+{
+"name": "3 ft cover",
+"note": "Brite White · priced per ft",
+"sku": "57061000030",
+"price": "$96.63",
+"qty": "0"
+},
+{
+"name": "4 ft cover",
+"note": "Brite White · priced per ft",
+"sku": "57061000040",
+"price": "$128.84",
+"qty": "2"
+},
+{
+"name": "5 ft cover",
+"note": "Brite White · priced per ft",
+"sku": "57061000050",
+"price": "$161.05",
+"qty": "0"
+},
+{
+"name": "6 ft cover",
+"note": "Brite White · priced per ft",
+"sku": "57061000060",
+"price": "$193.26",
+"qty": "1"
+},
+{
+"name": "7 ft cover",
+"note": "Brite White · priced per ft",
+"sku": "57061000070",
+"price": "$225.47",
+"qty": "0"
+},
+{
+"name": "8 ft cover",
+"note": "Brite White · priced per ft",
+"sku": "57061000080",
+"price": "$257.68",
+"qty": "0"
+}
+]
+},
+{
+"name": "End caps",
+"rows": [
+{
+"name": "2\" left end cap",
+"note": "Adjusts up to 1\"",
+"sku": "57061015000",
+"price": "$17.72",
+"qty": "0"
+},
+{
+"name": "2\" right end cap",
+"note": "Adjusts up to 1\"",
+"sku": "57061016000",
+"price": "$17.72",
+"qty": "0"
+},
+{
+"name": "4\" left end cap",
+"note": "Adjusts up to 3\"",
+"sku": "57061004001",
+"price": "$20.96",
+"qty": "2"
+},
+{
+"name": "4\" right end cap",
+"note": "Adjusts up to 3\"",
+"sku": "57061004002",
+"price": "$20.96",
+"qty": "2"
+}
+]
+},
+{
+"name": "Corners",
+"rows": [
+{
+"name": "90° inside corner",
+"note": "",
+"sku": "57061008000",
+"price": "$24.18",
+"qty": "1"
+},
+{
+"name": "135° inside corner",
+"note": "",
+"sku": "57061017000",
+"price": "$30.63",
+"qty": "0"
+},
+{
+"name": "90° outside corner",
+"note": "",
+"sku": "57061020000",
+"price": "$30.63",
+"qty": "0"
+},
+{
+"name": "135° outside corner",
+"note": "",
+"sku": "57061025000",
+"price": "$36.87",
+"qty": "0"
+}
+]
+},
+{
+"name": "Filler sleeves",
+"rows": [
+{
+"name": "2\" filler sleeve",
+"note": "Covers gaps",
+"sku": "57061006000",
+"price": "$12.88",
+"qty": "0"
+},
+{
+"name": "4\" filler sleeve",
+"note": "Covers gaps",
+"sku": "57061009040",
+"price": "$16.12",
+"qty": "0"
+},
+{
+"name": "7\" filler sleeve",
+"note": "Covers gaps",
+"sku": "57061009070",
+"price": "$17.82",
+"qty": "0"
+},
+{
+"name": "14\" filler sleeve",
+"note": "Covers gaps",
+"sku": "57061009014",
+"price": "$24.18",
+"qty": "0"
+}
+]
+},
+{
+"name": "Accessories",
+"rows": [
+{
+"name": "End plate",
+"note": "[confirm]",
+"sku": "57061007000",
+"price": "$20.96",
+"qty": "0"
+}
+]
+}
+];
+const summary = [
+{
+"qty": "2",
+"name": "4 ft cover",
+"price": "$257.68"
+},
+{
+"qty": "1",
+"name": "6 ft cover",
+"price": "$193.26"
+},
+{
+"qty": "2",
+"name": "4\" left end cap",
+"price": "$41.92"
+},
+{
+"qty": "2",
+"name": "4\" right end cap",
+"price": "$41.92"
+},
+{
+"qty": "1",
+"name": "90° inside corner",
+"price": "$24.18"
+}
+];
+const total = '$558.96';
+return { groups, summary, total };
+}
+}
+</script>
+</body>
+</html>

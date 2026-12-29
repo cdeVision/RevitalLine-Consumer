@@ -33,3 +33,9 @@
 - Provide exact file paths for changes.
 - Show only necessary edits.
 - Preserve existing behavior unless explicitly asked to change it.
+
+## Shopping cart project (RevitalLine / Slant/Fin)
+- Custom WooCommerce cart: custom product listing and product detail pages for baseboard heating covers. Templates live in `woocommerce/`.
+- Orders are fulfilled by Peabody Sales & Service, which runs Epicor Eclipse. Integration reference is in `_docs/` (start with `_docs/README.md`). Read the relevant section of `_docs/` before writing any Eclipse/XML order code; don't guess tag names.
+- `_docs/` is reference only — never load it from theme code.
+- Never submit test orders or forms on the live site.

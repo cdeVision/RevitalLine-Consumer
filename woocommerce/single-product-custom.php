@@ -27,7 +27,7 @@ include(get_template_directory() . '/page-inc-content-start.php'); ?>
 <?php //if ( function_exists( 'block_template_part' ) ) : ?>
 		<?php 
 		$title_override = "Shop";
-		include get_template_directory() . '/blocks/page-header/cdev-page-header.php'; 
+		include get_template_directory() . '/blocks/page-header/page-header.php'; 
 		?>
 <?php //endif; ?>
 
