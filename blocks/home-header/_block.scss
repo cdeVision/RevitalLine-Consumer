@@ -9,7 +9,8 @@ $home-banner-text-padding: 0;
 $home-banner-text-max-width: 640px;
 $home-banner-paragraph-max-width: 504px;
 $home-header-gradient-start: #0e0e0e;
-$home-header-gradient-end: rgba(14, 14, 14, 0.15);
+$home-header-gradient-middle: rgba(14, 14, 14, 0.75);
+$home-header-gradient-end: rgba(14, 14, 14, 0);
 $home-header-gradient-full-bleed-break: 650px;
 
 .home-header-block {
@@ -108,7 +109,7 @@ $home-header-gradient-full-bleed-break: 650px;
                     position: absolute;
                     top: 0;
                     left: 0;
-                    width: calc(50% + 15px);
+                    width: 75%;
                     height: 100%;
                     z-index: 2;
                     pointer-events: none;
@@ -116,6 +117,7 @@ $home-header-gradient-full-bleed-break: 650px;
                     background: linear-gradient(
                         to right,
                         $home-header-gradient-start 0%,
+                        $home-header-gradient-middle 50%,
                         $home-header-gradient-end 100%
                     );
 

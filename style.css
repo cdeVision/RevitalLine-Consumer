@@ -2824,12 +2824,12 @@ body.resize-animation-stopper * {
   position: absolute;
   top: 0;
   left: 0;
-  width: calc(50% + 15px);
+  width: 75%;
   height: 100%;
   z-index: 2;
   pointer-events: none;
   opacity: 0.95;
-  background: linear-gradient(to right, #0e0e0e 0%, rgba(14, 14, 14, 0.15) 100%);
+  background: linear-gradient(to right, #0e0e0e 0%, rgba(14, 14, 14, 0.75) 50%, rgba(14, 14, 14, 0) 100%);
 }
 @media (max-width: 650px) {
   .home-header.header-slideshow .home_slideshow .slide::before {
